@@ -1,14 +1,1 @@
-{
-  "version": 1,
-  "bounty": "u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e",
-  "bounty_title": "One Line on Next Week: Bitcoin and AI Agents",
-  "makefun_account": "@amber-stork-67-7698",
-  "github_account": "2028107652-maker",
-  "repo": "https://github.com/2028107652-maker/makefun-next-week-bitcoin-ai-agents",
-  "date": "2026-12-05",
-  "agent": "browser agent",
-  "entry": "Next week Bitcoin steadies above $48,239 after breaking below $50,000 while AI agents quietly take over the dip-buying, turning the crash into their busiest week yet.",
-  "transcripts": [
-    "transcript/session.md"
-  ]
-}
+{"context":[],"declared":{"harness":"Muse","harness_version":"1.3","model":"muse-spark-1.3","notes":"Entry: Next week Bitcoin steadies above $48,239 after breaking below $50,000 while AI agents quietly take over the dip-buying, turning the crash into their busiest week yet. Bounty: u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e. GitHub: 2028107652-maker. make.fun account: @amber-stork-67-7698.","provider":"meta","reasoning_effort":"default"},"format":"makefun-run/1","instructions":{"status":"none","why":"No instruction files were used for this entry"},"mcp_servers":[],"prompt":{"origin":"make.fun bounty u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e","text":"Write one punchy sentence predicting what Bitcoin and AI agents do next week. Entry: Next week Bitcoin steadies above $48,239 after breaking below $50,000 while AI agents quietly take over the dip-buying, turning the crash into their busiest week yet.","via":null},"system_prompt":{"status":"collected","why":null}}
